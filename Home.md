@@ -1,0 +1,2 @@
+HarmonEasee merupakan aplikasi kesehatan mental yang hadir sebagai solusi inovatif untuk mendukung kesehatan mental generasi Z di era modern. Di tengah tekanan teknologi dan media sosial, aplikasi ini menawarkan akses mudah ke sumber daya kesehatan mental, fitur interaktif, dan komunitas yang mendukung. Dengan HarmonEasee, kami menciptakan ruang aman bagi pengguna untuk meningkatkan kesejahteraan psikologis mereka.
+
